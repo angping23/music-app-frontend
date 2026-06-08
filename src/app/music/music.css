@@ -1,0 +1,39 @@
+.container{
+    color:white;
+}
+
+.table{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.table td{
+    color:black;
+    vertical-align:middle;
+}
+
+.table th{
+    font-size:18px;
+}
+
+.card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    border:none;
+    border-radius:15px;
+    color:white;
+}
+
+.form-control{
+    height:45px;
+    border-radius:10px;
+}
+
+.btn-success{
+    border-radius:10px;
+}
+
+.btn-secondary{
+    border-radius:10px;
+}

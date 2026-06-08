@@ -1,0 +1,29 @@
+<div class="login-container">
+
+  <div class="login-card">
+
+    <h1>Music App</h1>
+
+    <h4>Login</h4>
+
+    <input
+      type="text"
+      class="form-control mb-3"
+      placeholder="Username"
+      [(ngModel)]="username">
+
+    <input
+      type="password"
+      class="form-control mb-3"
+      placeholder="Password"
+      [(ngModel)]="password">
+
+    <button
+      class="btn btn-primary w-100"
+      (click)="login()">
+        Login
+    </button>
+
+  </div>
+
+</div>
